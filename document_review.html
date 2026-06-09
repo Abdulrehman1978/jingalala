@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Consultant Engagement Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#932400",
+                        "danger": "#DC2626",
+                        "outline": "#747688",
+                        "primary-fixed-dim": "#b9c3ff",
+                        "surface-container": "#eaedff",
+                        "surface-bright": "#faf8ff",
+                        "secondary-fixed-dim": "#5cd8da",
+                        "on-primary-fixed": "#001257",
+                        "on-tertiary-fixed": "#3b0900",
+                        "on-primary-container": "#dfe2ff",
+                        "surface-container-low": "#f2f3ff",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#131b2e",
+                        "inverse-on-surface": "#eef0ff",
+                        "outline-variant": "#c4c5d9",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#bd3100",
+                        "tertiary-fixed-dim": "#ffb5a0",
+                        "on-background": "#131b2e",
+                        "card": "#FFFFFF",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#002020",
+                        "surface-dim": "#d2d9f4",
+                        "surface": "#F8F9FC",
+                        "inverse-surface": "#283044",
+                        "on-surface-variant": "#434656",
+                        "on-tertiary": "#ffffff",
+                        "warning": "#F59E0B",
+                        "secondary-container": "#79f2f4",
+                        "on-primary-fixed-variant": "#0033c1",
+                        "background": "#faf8ff",
+                        "primary-container": "#1b4fff",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#b9c3ff",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "success": "#16A34A",
+                        "secondary-fixed": "#7cf5f7",
+                        "primary": "#0038d1",
+                        "on-secondary-fixed-variant": "#004f50",
+                        "on-secondary-container": "#006e6f",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#dde1ff",
+                        "tertiary-fixed": "#ffdbd1",
+                        "secondary": "#00696b",
+                        "on-tertiary-fixed-variant": "#872000",
+                        "surface-container-highest": "#dae2fd",
+                        "border": "#E2E8F0",
+                        "on-tertiary-container": "#ffdcd3",
+                        "surface-container-high": "#e2e7ff",
+                        "text-secondary": "#64748B",
+                        "surface-variant": "#dae2fd",
+                        "surface-tint": "#0646f8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-margin-mobile": "16px",
+                        "element-gap": "16px",
+                        "container-margin-desktop": "32px",
+                        "gutter": "24px",
+                        "section-gap": "48px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-xl": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+                        "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface h-full font-body-md antialiased overflow-x-hidden selection:bg-primary/20 selection:text-primary">
+<!-- Top Navigation AppBar (Translating JSON styles) -->
+<header class="shadow-sm bg-surface flex justify-between items-center w-full px-container-margin-mobile md:px-container-margin-desktop py-4 sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-surface-variant rounded-full transition-colors text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="text-headline-md font-headline-md font-bold text-primary tracking-tight">TAXZONE</div>
+</div>
+<div class="flex items-center gap-element-gap">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors duration-200 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined fill" data-icon="person">person</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area (ScrollView equivalent) -->
+<main class="max-w-4xl mx-auto w-full px-container-margin-mobile md:px-container-margin-desktop py-section-gap pb-32 md:pb-section-gap min-h-screen">
+<!-- Header Section -->
+<div class="mb-8 md:mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h1 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg-mobile md:font-headline-lg text-on-surface mb-2">Acme Corp</h1>
+<div class="flex flex-wrap items-center gap-3 text-body-md font-body-md text-text-secondary">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="description">description</span>
+                            GST Filing
+                        </span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="flex items-center gap-1 text-warning font-medium">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span>
+                            Due: Oct 15, 2023
+                        </span>
+</div>
+</div>
+<div class="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full font-label-md text-label-md">
+<span class="material-symbols-outlined" data-icon="hourglass_empty">hourglass_empty</span>
+                    Pending Review
+                </div>
+</div>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface mb-6 border-b border-border pb-2">Documents for Review</h2>
+<!-- Document List -->
+<div class="space-y-gutter">
+<!-- Document Card 1: PAN Card -->
+<div class="bg-card shadow-sm rounded-2xl border border-border p-6 transition-all hover:shadow-md group">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<!-- Doc Info -->
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-variant rounded-xl text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-2xl fill" data-icon="id_card">id_card</span>
+</div>
+<div>
+<h3 class="text-body-lg font-body-lg font-medium text-on-surface mb-1">PAN Card</h3>
+<div class="flex items-center gap-2">
+<span class="bg-success/10 text-success text-label-sm font-label-sm px-2 py-0.5 rounded-full uppercase tracking-wider">Uploaded</span>
+<span class="text-body-sm font-body-sm text-text-secondary">Last modified: 2 hrs ago</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center flex-wrap gap-3 w-full md:w-auto">
+<button class="flex-1 md:flex-none text-primary hover:text-primary-container font-label-md text-label-md py-2 px-4 flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="visibility">visibility</span>
+                            View File
+                        </button>
+<button class="flex-1 md:flex-none bg-danger/10 text-danger hover:bg-danger hover:text-white font-label-md text-label-md py-2 px-4 rounded-lg flex items-center justify-center gap-2 transition-all border border-transparent hover:border-danger">
+<span class="material-symbols-outlined text-sm" data-icon="close">close</span>
+                            Reject
+                        </button>
+<button class="flex-1 md:flex-none bg-success text-white hover:bg-success/90 font-label-md text-label-md py-2 px-6 rounded-lg flex items-center justify-center gap-2 transition-all shadow-sm">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+                            Approve
+                        </button>
+</div>
+</div>
+</div>
+<!-- Document Card 2: Bank Statement (Mocked Rejection State) -->
+<div class="bg-card shadow-sm rounded-2xl border border-danger/30 p-6 relative overflow-hidden">
+<!-- Red ambient glow indicator -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-danger"></div>
+<div class="flex flex-col gap-6">
+<!-- Top Info Row -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-variant rounded-xl text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-2xl fill" data-icon="account_balance">account_balance</span>
+</div>
+<div>
+<h3 class="text-body-lg font-body-lg font-medium text-on-surface mb-1">Bank Statement Q3</h3>
+<div class="flex items-center gap-2">
+<span class="bg-danger/10 text-danger text-label-sm font-label-sm px-2 py-0.5 rounded-full uppercase tracking-wider">Rejected</span>
+<span class="text-body-sm font-body-sm text-text-secondary">Needs action</span>
+</div>
+</div>
+</div>
+<!-- Actions (Disabled/View Only in Reject State) -->
+<div class="flex items-center gap-3 w-full md:w-auto opacity-50 pointer-events-none">
+<button class="text-primary font-label-md text-label-md py-2 px-4 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="visibility">visibility</span>
+                                View File
+                            </button>
+<button class="bg-danger/10 text-danger font-label-md text-label-md py-2 px-4 rounded-lg flex items-center justify-center gap-2 border border-danger">
+<span class="material-symbols-outlined text-sm" data-icon="close">close</span>
+                                Rejected
+                            </button>
+</div>
+</div>
+<!-- Rejection Input Area -->
+<div class="bg-surface-container-low rounded-xl p-4 border border-border mt-2">
+<label class="block text-label-md font-label-md text-on-surface mb-2 flex items-center gap-2" for="rejection_reason">
+<span class="material-symbols-outlined text-danger text-sm" data-icon="error">error</span>
+                            Provide Rejection Reason
+                        </label>
+<div class="flex flex-col gap-3">
+<textarea class="w-full rounded-lg border-outline-variant bg-surface-container-lowest text-on-surface text-body-md font-body-md focus:border-primary focus:ring-2 focus:ring-primary/20 placeholder-outline p-3 resize-none shadow-sm" id="rejection_reason" placeholder="Explain what is missing or incorrect..." rows="3"></textarea>
+<div class="flex justify-end gap-3 mt-1">
+<button class="text-text-secondary hover:text-on-surface font-label-md text-label-md py-2 px-4 rounded-lg transition-colors">
+                                    Cancel
+                                </button>
+<button class="bg-primary hover:bg-primary/90 text-white font-label-md text-label-md py-2 px-6 rounded-lg flex items-center justify-center gap-2 transition-all shadow-sm">
+<span class="material-symbols-outlined text-sm" data-icon="send">send</span>
+                                    Send to Client
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TAXZONE - Client Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#932400",
+                        "danger": "#DC2626",
+                        "outline": "#747688",
+                        "primary-fixed-dim": "#b9c3ff",
+                        "surface-container": "#eaedff",
+                        "surface-bright": "#faf8ff",
+                        "secondary-fixed-dim": "#5cd8da",
+                        "on-primary-fixed": "#001257",
+                        "on-tertiary-fixed": "#3b0900",
+                        "on-primary-container": "#dfe2ff",
+                        "surface-container-low": "#f2f3ff",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#131b2e",
+                        "inverse-on-surface": "#eef0ff",
+                        "outline-variant": "#c4c5d9",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#bd3100",
+                        "tertiary-fixed-dim": "#ffb5a0",
+                        "on-background": "#131b2e",
+                        "card": "#FFFFFF",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#002020",
+                        "surface-dim": "#d2d9f4",
+                        "surface": "#F8F9FC",
+                        "inverse-surface": "#283044",
+                        "on-surface-variant": "#434656",
+                        "on-tertiary": "#ffffff",
+                        "warning": "#F59E0B",
+                        "secondary-container": "#79f2f4",
+                        "on-primary-fixed-variant": "#0033c1",
+                        "background": "#faf8ff",
+                        "primary-container": "#1b4fff",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#b9c3ff",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "success": "#16A34A",
+                        "secondary-fixed": "#7cf5f7",
+                        "primary": "#0038d1",
+                        "on-secondary-fixed-variant": "#004f50",
+                        "on-secondary-container": "#006e6f",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#dde1ff",
+                        "tertiary-fixed": "#ffdbd1",
+                        "secondary": "#00696b",
+                        "on-tertiary-fixed-variant": "#872000",
+                        "surface-container-highest": "#dae2fd",
+                        "border": "#E2E8F0",
+                        "on-tertiary-container": "#ffdcd3",
+                        "surface-container-high": "#e2e7ff",
+                        "text-secondary": "#64748B",
+                        "surface-variant": "#dae2fd",
+                        "surface-tint": "#0646f8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-margin-mobile": "16px",
+                        "element-gap": "16px",
+                        "container-margin-desktop": "32px",
+                        "gutter": "24px",
+                        "section-gap": "48px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter", "sans-serif"],
+                        "headline-md": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "label-md": ["Inter", "sans-serif"],
+                        "headline-lg-mobile": ["Inter", "sans-serif"],
+                        "headline-sm": ["Inter", "sans-serif"],
+                        "body-sm": ["Inter", "sans-serif"],
+                        "headline-lg": ["Inter", "sans-serif"],
+                        "label-sm": ["Inter", "sans-serif"],
+                        "headline-xl": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+                        "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8F9FC; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="hidden md:flex justify-between items-center w-full px-container-margin-desktop py-4 shadow-sm bg-surface sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A professional headshot of a confident individual, well-lit with soft, studio-quality lighting against a neutral light grey background. They are wearing smart casual business attire. The image uses a modern, high-contrast, clean corporate aesthetic suitable for a professional SaaS application user avatar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4dS_R7vp5OxqKkIX8xJId2g5yNN6z56CtXcQYIII4x_TjVDjRcGUPYbYZ409QZNcqwSDS3P9w6UxrSOpKxOnJ9L2hQyB_8TRe6bUxkgCJMKRk1va53oGvMPypWO99AqIxsiu86TpXSxg3iqhhUlIFNVxmamAjXq562e-A_DcdNV0q_1b2mXxRvZMhJsjhE3dI7J9c98sI255_v99F0KRJdjSmZGbgmmVj1O7dDVGhf9Oprp2DtQu1_Sti55iPJ3GrssKGJr3uujk"/>
+</div>
+<h1 class="text-headline-lg font-headline-lg text-primary tracking-tight">TAXZONE</h1>
+</div>
+<nav class="flex items-center gap-8">
+<a class="text-primary font-bold hover:text-primary transition-colors duration-200" href="#">Dashboard</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Tasks</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Documents</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Profile</a>
+</nav>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-high transition-colors flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<!-- Mobile Header Container -->
+<div class="md:hidden flex justify-between items-center px-container-margin-mobile py-4 bg-surface shadow-sm sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHoWUt4FryBr7Gai0rqXdJdY4mJcPPbt_CmzVpXlcce-j5XXJw620EfUkX-NnqtaQgzOIIKn3SKYtk9Vu5Im_w88UjayhYJlc1XhOYg-r6UYiUzT0qsiqNVrxLHnWuE2hZsvFLP2r5R26KlKDuYI5dSU7SWER_ngiHOKA8UkES_BU1BOEwunQBPKrxfZEp3l_wNuBzEcW4HxTCGTmAwaXKUl2l4OV4-a-i_MBIXGXUB32wlkHAO2PHjneRQw4yLsA61U0bAIqxXWI"/>
+</div>
+<h1 class="text-headline-md font-headline-md text-primary">TAXZONE</h1>
+</div>
+<button class="text-on-surface">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+<!-- Main Content -->
+<main class="max-w-7xl mx-auto px-container-margin-mobile md:px-container-margin-desktop py-8 md:py-12 flex flex-col gap-section-gap">
+<!-- Page Header -->
+<div class="flex justify-between items-end">
+<div>
+<h2 class="text-headline-xl font-headline-xl md:block hidden">Your Tax Workspace</h2>
+<h2 class="text-headline-lg-mobile font-headline-lg-mobile block md:hidden">Your Tax Workspace</h2>
+<p class="text-body-lg font-body-lg text-text-secondary mt-2">Manage your filings and documents securely.</p>
+</div>
+<button aria-label="Help" class="w-10 h-10 rounded-full bg-surface-container-high text-primary hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+</button>
+</div>
+<!-- Active Service Card -->
+<section class="bg-card shadow-sm rounded-2xl border border-border p-6 md:p-8 flex flex-col gap-6 relative overflow-hidden group">
+<!-- Subtle gradient background -->
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container/50 to-transparent pointer-events-none"></div>
+<div class="flex justify-between items-start z-10 relative">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-primary-container/10 text-primary px-3 py-1 rounded-full text-label-sm font-label-sm uppercase tracking-wider">Active Filing</span>
+<span class="text-text-secondary text-body-sm font-body-sm">Due: Oct 31, 2024</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">ITR Filing - FY 2023-24</h3>
+<p class="text-body-md font-body-md text-text-secondary mt-1">Individual Tax Return</p>
+</div>
+<div class="hidden md:flex w-16 h-16 rounded-xl bg-surface-container-high items-center justify-center text-primary">
+<span class="material-symbols-outlined text-4xl" data-icon="receipt_long">receipt_long</span>
+</div>
+</div>
+<!-- Action Warning Banner -->
+<div class="bg-error-container/20 border border-error-container rounded-lg p-4 flex items-start gap-4 z-10 relative">
+<span class="material-symbols-outlined text-danger mt-0.5" data-icon="error">error</span>
+<div class="flex-1">
+<h4 class="text-label-md font-label-md text-danger">Action Required: 2 documents needed</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Please upload the requested documents below to proceed with your filing.</p>
+</div>
+</div>
+<!-- Document Checklist -->
+<div class="mt-4 z-10 relative flex flex-col gap-4">
+<h4 class="text-label-md font-label-md text-on-surface uppercase tracking-wider border-b border-border pb-2">Document Requirements</h4>
+<!-- Item 1: Upload Needed -->
+<div class="flex flex-col md:flex-row justify-between md:items-center gap-4 p-4 rounded-xl border border-border hover:shadow-md transition-shadow bg-surface-lowest">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant mt-0.5">
+<span class="material-symbols-outlined text-sm" data-icon="description">description</span>
+</div>
+<div>
+<p class="text-body-md font-body-md text-on-surface font-medium">Form 16 - Part A &amp; B</p>
+<p class="text-body-sm font-body-sm text-text-secondary">From your current employer.</p>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-on-primary px-4 py-2 rounded-lg text-label-md font-label-md transition-colors flex items-center justify-center gap-2 w-full md:w-auto">
+<span class="material-symbols-outlined text-sm" data-icon="upload_file">upload_file</span>
+                        Upload File
+                    </button>
+</div>
+<!-- Item 2: Rejected -->
+<div class="flex flex-col md:flex-row justify-between md:items-center gap-4 p-4 rounded-xl border border-danger/30 hover:shadow-md transition-shadow bg-surface-lowest">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-error-container flex items-center justify-center text-danger mt-0.5">
+<span class="material-symbols-outlined text-sm" data-icon="close">close</span>
+</div>
+<div class="flex-1">
+<p class="text-body-md font-body-md text-on-surface font-medium">Investment Proofs (80C)</p>
+<div class="bg-error-container/20 border-l-2 border-danger p-2 mt-2 rounded-r">
+<p class="text-body-sm font-body-sm text-danger font-medium">Rejected: Illegible scan</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Please re-scan the document ensuring all text is clearly visible.</p>
+</div>
+</div>
+</div>
+<button class="bg-surface hover:bg-surface-container border border-border text-primary px-4 py-2 rounded-lg text-label-md font-label-md transition-colors flex items-center justify-center gap-2 w-full md:w-auto">
+<span class="material-symbols-outlined text-sm" data-icon="find_replace">find_replace</span>
+                        Replace File
+                    </button>
+</div>
+<!-- Item 3: Completed -->
+<div class="flex flex-col md:flex-row justify-between md:items-center gap-4 p-4 rounded-xl border border-border bg-surface-container-low opacity-70">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-success/10 flex items-center justify-center text-success mt-0.5">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+</div>
+<div>
+<p class="text-body-md font-body-md text-on-surface font-medium line-through decoration-on-surface-variant">PAN Card Copy</p>
+<p class="text-body-sm font-body-sm text-success">Verified successfully.</p>
+</div>
+</div>
+<button class="text-text-secondary hover:text-primary px-4 py-2 text-label-md font-label-md transition-colors flex items-center justify-center gap-2 w-full md:w-auto" disabled="">
+<span class="material-symbols-outlined text-sm" data-icon="visibility">visibility</span>
+                        View
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 pb-safe shadow-md bg-surface border-t border-outline-variant/30 rounded-t-xl">
+<a class="flex flex-col items-center justify-center bg-primary-container/10 text-primary rounded-xl px-3 py-1 scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="text-label-sm font-label-sm mt-1">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline px-3 py-1 hover:bg-surface-container-high transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="text-label-sm font-label-sm mt-1">Tasks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline px-3 py-1 hover:bg-surface-container-high transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="folder_open">folder_open</span>
+<span class="text-label-sm font-label-sm mt-1">Documents</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline px-3 py-1 hover:bg-surface-container-high transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-label-sm font-label-sm mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

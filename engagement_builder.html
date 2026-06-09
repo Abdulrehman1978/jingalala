@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create New Engagement - TAXZONE</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#932400",
+                      "danger": "#DC2626",
+                      "outline": "#747688",
+                      "primary-fixed-dim": "#b9c3ff",
+                      "surface-container": "#eaedff",
+                      "surface-bright": "#faf8ff",
+                      "secondary-fixed-dim": "#5cd8da",
+                      "on-primary-fixed": "#001257",
+                      "on-tertiary-fixed": "#3b0900",
+                      "on-primary-container": "#dfe2ff",
+                      "surface-container-low": "#f2f3ff",
+                      "error-container": "#ffdad6",
+                      "on-surface": "#131b2e",
+                      "inverse-on-surface": "#eef0ff",
+                      "outline-variant": "#c4c5d9",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#bd3100",
+                      "tertiary-fixed-dim": "#ffb5a0",
+                      "on-background": "#131b2e",
+                      "card": "#FFFFFF",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed": "#002020",
+                      "surface-dim": "#d2d9f4",
+                      "surface": "#F8F9FC",
+                      "inverse-surface": "#283044",
+                      "on-surface-variant": "#434656",
+                      "on-tertiary": "#ffffff",
+                      "warning": "#F59E0B",
+                      "secondary-container": "#79f2f4",
+                      "on-primary-fixed-variant": "#0033c1",
+                      "background": "#faf8ff",
+                      "primary-container": "#1b4fff",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#b9c3ff",
+                      "on-primary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "success": "#16A34A",
+                      "secondary-fixed": "#7cf5f7",
+                      "primary": "#0038d1",
+                      "on-secondary-fixed-variant": "#004f50",
+                      "on-secondary-container": "#006e6f",
+                      "on-error": "#ffffff",
+                      "primary-fixed": "#dde1ff",
+                      "tertiary-fixed": "#ffdbd1",
+                      "secondary": "#00696b",
+                      "on-tertiary-fixed-variant": "#872000",
+                      "surface-container-highest": "#dae2fd",
+                      "border": "#E2E8F0",
+                      "on-tertiary-container": "#ffdcd3",
+                      "surface-container-high": "#e2e7ff",
+                      "text-secondary": "#64748B",
+                      "surface-variant": "#dae2fd",
+                      "surface-tint": "#0646f8"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-margin-mobile": "16px",
+                      "element-gap": "16px",
+                      "container-margin-desktop": "32px",
+                      "gutter": "24px",
+                      "section-gap": "48px",
+                      "base": "4px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "label-md": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "body-sm": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "headline-xl": ["Inter"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                      "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col light antialiased">
+<!-- TopAppBar Shared Component -->
+<header class="flex justify-between items-center w-full px-container-margin-mobile md:px-container-margin-desktop py-4 shadow-sm bg-surface sticky top-0 z-40 border-b border-border">
+<div class="flex items-center gap-4">
+<button class="p-2 -ml-2 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">arrow_back</span>
+</button>
+<!-- Leading Avatar per JSON (though semantically a back button is better here, strict adherence to JSON structure requires avatar) -->
+<img alt="User Profile" class="w-8 h-8 rounded-full border border-border hidden md:block" data-alt="A professional headshot of a corporate tax consultant in a bright, modern office setting. The consultant wears a crisp navy suit, projecting authority and trust. The lighting is high-key and clean, matching the premium SaaS aesthetic of the application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAHjhTr-ZpxACGxpv3cVOdeFBsZ8rID1RNfAp923ZAaYcSNkj_SRjEQemi2gz-FPbqJk9WnpPSinFeUstOnxGh4iEpSZ32YR51SCQ-iPiQQ62pzOyP4cNr7uVlxP4oBazDb6jOdSX5lEly_hLe2mQKDn0QMZCHe8xik6-zMMrkQ_h41GrDgPJpJonxrbjX3K1aufBbKMDKQJ6DdhwBOUYP7tVrxAv5zEhPF8zo4008PHkMfZMKM6RUyrqpMIVR7rIE5F_O5k7DQTA"/>
+</div>
+<h1 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg-mobile md:font-headline-lg font-bold text-primary tracking-tight">
+            TAXZONE
+        </h1>
+<button class="p-2 -mr-2 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-primary">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-3xl mx-auto px-container-margin-mobile md:px-container-margin-desktop py-8 pb-32">
+<div class="mb-8">
+<h2 class="text-headline-xl font-headline-xl text-on-surface">Create New Engagement</h2>
+<p class="text-body-md font-body-md text-text-secondary mt-2">Configure client details and assign scope parameters.</p>
+</div>
+<form class="space-y-6">
+<!-- Client Selection Card -->
+<div class="bg-card rounded-2xl shadow-sm border border-border p-6 hover:shadow-md transition-shadow duration-300">
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">corporate_fare</span>
+                    Client Details
+                </h3>
+<div class="space-y-3">
+<label class="text-label-md font-label-md text-on-surface block">Select Client</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant">search</span>
+<input class="w-full pl-10 pr-4 py-3 rounded-lg border border-border bg-surface focus:ring-2 focus:ring-primary focus:border-primary text-body-md font-body-md outline-none transition-all placeholder:text-outline" placeholder="Search clients..." type="text"/>
+</div>
+<p class="text-label-sm font-label-sm text-text-secondary mt-1">Start typing to search existing clients or add a new one.</p>
+</div>
+</div>
+<!-- Scope Card -->
+<div class="bg-card rounded-2xl shadow-sm border border-border p-6 hover:shadow-md transition-shadow duration-300">
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">assignment</span>
+                    Engagement Scope
+                </h3>
+<div class="space-y-6">
+<!-- Service Type -->
+<div class="space-y-3">
+<label class="text-label-md font-label-md text-on-surface block">Service Type</label>
+<div class="flex flex-wrap gap-3">
+<button class="px-5 py-2.5 rounded-lg bg-primary-container text-on-primary-fixed-variant font-label-md text-label-md border-2 border-primary shadow-sm transition-all hover:bg-primary-fixed" type="button">
+                                ITR Filing
+                            </button>
+<button class="px-5 py-2.5 rounded-lg bg-surface text-on-surface-variant font-label-md text-label-md border border-border hover:bg-surface-container-high hover:border-outline transition-all" type="button">
+                                GST Registration
+                            </button>
+<button class="px-5 py-2.5 rounded-lg bg-surface text-on-surface-variant font-label-md text-label-md border border-border hover:bg-surface-container-high hover:border-outline transition-all" type="button">
+                                TDS Returns
+                            </button>
+</div>
+</div>
+<!-- Financial Year -->
+<div class="space-y-3">
+<label class="text-label-md font-label-md text-on-surface block">Financial Year</label>
+<div class="relative w-full md:w-1/2">
+<select class="w-full pl-4 pr-10 py-3 rounded-lg border border-border bg-surface focus:ring-2 focus:ring-primary focus:border-primary text-body-md font-body-md outline-none appearance-none cursor-pointer">
+<option>2023-24</option>
+<option>2022-23</option>
+<option>2021-22</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Assignments & Timeline Card -->
+<div class="bg-card rounded-2xl shadow-sm border border-border p-6 hover:shadow-md transition-shadow duration-300">
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">group</span>
+                    Assignments &amp; Timeline
+                </h3>
+<div class="space-y-6">
+<!-- Assign Consultant -->
+<div class="space-y-3">
+<label class="text-label-md font-label-md text-on-surface block flex justify-between">
+                            Assign Consultant
+                            <a class="text-primary hover:underline font-label-sm text-label-sm" href="#">View Capacity</a>
+</label>
+<div class="flex gap-2 overflow-x-auto pb-2 -mx-2 px-2 snap-x">
+<!-- Selected Consultant -->
+<div class="flex flex-col items-center gap-2 p-3 rounded-xl bg-surface-container-low border-2 border-primary min-w-[90px] cursor-pointer snap-start">
+<img alt="Consultant" class="w-12 h-12 rounded-full object-cover" data-alt="A portrait of a male financial consultant looking directly at the camera with a confident, reassuring expression. He is dressed in business casual attire in a bright, modern corporate environment. Clean lighting emphasizes professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtBvDo3mjBYjo_5hnNWGiJ_lYyMdtFXF3A4hRystNU_40mLZ3isZZE6EM6q1QIJmEyxuDgxqfoCwOa7QEC1ldlAHIjA_38wrAFZPywT_CpIH-p0FjjgS9fG37mjMm9p9XYX4_U5FqcyoHxfcOHHhHoSZ7t3aERaROu4Oemyxvtt5Tn0l8I1FUmr-ULMs_W5Xu8-S4eKuA3xHpcSr57sTq_Iodw22t8gE0-OV1Jsp6gxo-WG0OV5zsQgGbfD6CNT3UH1IoPAN8LdHo"/>
+<span class="text-label-sm font-label-sm text-on-surface text-center">J. Smith</span>
+</div>
+<!-- Available Consultant -->
+<div class="flex flex-col items-center gap-2 p-3 rounded-xl hover:bg-surface border-2 border-transparent hover:border-border min-w-[90px] cursor-pointer transition-all snap-start">
+<img alt="Consultant" class="w-12 h-12 rounded-full object-cover grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all" data-alt="A portrait of a female tax expert smiling subtly. She is wearing a professional blouse in a well-lit office space featuring subtle high-tech elements in the background. The visual tone is accessible yet highly authoritative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACmaJf0sH7U6mhZow74m12izHHZ3YE-DKK-D98GiIUeXyEJKcBJD3av4yN7tei3W84drG5u2-F9VIXJy4g-LGXp4beIViB8iFEW3qtg_owZnBUTAXnmIGL56g3U9wsoCqSLmxGoiOx0gOUm__jBB_PqL5e5xK0RwKnKHWLVUr3jDPZweu-nYrkIbkhWRAH5GZkfp6xbclSfDf38oGeMHVKaqo2ifHT6-T3uJ9dXltKJwhmJ2ZUS4mYepzrptuDa-woMAHOTxxmpRQ"/>
+<span class="text-label-sm font-label-sm text-on-surface-variant text-center">S. Davis</span>
+</div>
+<!-- Available Consultant -->
+<div class="flex flex-col items-center gap-2 p-3 rounded-xl hover:bg-surface border-2 border-transparent hover:border-border min-w-[90px] cursor-pointer transition-all snap-start">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant font-headline-sm">
+                                    AK
+                                </div>
+<span class="text-label-sm font-label-sm text-on-surface-variant text-center">A. Kumar</span>
+</div>
+</div>
+</div>
+<!-- Due Date -->
+<div class="space-y-3 pt-2 border-t border-border">
+<label class="text-label-md font-label-md text-on-surface block">Due Date</label>
+<button class="w-full md:w-1/2 flex items-center justify-between px-4 py-3 rounded-lg border border-border bg-surface hover:bg-surface-container-high transition-colors text-body-md font-body-md text-on-surface" type="button">
+<span class="text-text-secondary">Select a date</span>
+<span class="material-symbols-outlined text-outline">calendar_month</span>
+</button>
+</div>
+</div>
+</div>
+</form>
+</main>
+<!-- Fixed Footer Action -->
+<div class="fixed bottom-0 left-0 w-full bg-card border-t border-border shadow-[0_-4px_15px_-3px_rgba(0,0,0,0.05)] p-4 md:p-6 z-50 flex justify-center">
+<div class="w-full max-w-3xl flex gap-4">
+<button class="hidden md:block flex-1 py-4 rounded-xl border border-border text-primary font-headline-sm text-headline-sm hover:bg-surface-container-low transition-colors">
+                Save Draft
+            </button>
+<button class="flex-[2] bg-primary text-on-primary py-4 rounded-xl text-headline-sm font-headline-sm shadow-md hover:bg-primary-fixed-variant transition-colors flex justify-center items-center gap-2">
+                Save &amp; Generate Document Requests
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>
